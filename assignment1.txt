@@ -1,0 +1,20 @@
+linux assignment1
+
+
+         commands used:
+
+
+ l use pwd to see where I am
+ i use mkdir to create directory called practice
+ i use cd to enter this directory
+ i use mkdir to create folders from the diagram
+ i use cd to enter those command
+ i use mkdir to create folders inside p1
+ i use touch to create hereWeAre
+ i use ls -R to check folder tree
+ i use cd ~ to go home from p3
+ i use ls -l to see a long listing 
+ i use cp -r to copy p3 to command
+ i use cd -r ~/practice/p1/hi/hello/p3/* /practice/command to copy files inside p3
+
+
